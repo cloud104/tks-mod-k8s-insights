@@ -1,9 +1,8 @@
 dashboard "kubernetes_resumo" {
-  title = "Kubernetes - Visão Geral"
-  documentation = file("./dashboard/tks/docs/kubernetes_cluster_dashboard)
+  title         = "Kubernetes - Visão Geral"
+  documentation = file("./dashboards/tks/docs/kubernetes_cluster_dashboard.md")
 
   container {
-
     card {
       title = "Clusters"
       width = 3
